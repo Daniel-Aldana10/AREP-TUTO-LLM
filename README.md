@@ -1,6 +1,6 @@
 # Tutorial LangChain
  
-Este proyecto es una guía práctica para aprender a utilizar LangChain con la API de OpenAI y a si bez entender diferentes conceptos que son necesarios para su uso. Incluye ejemplos de configuración, creación de cadenas de prompts, manejo de memoria y generación de contenido educativo.
+Este proyecto es una guía práctica para aprender a utilizar LangChain con la API de OpenAI y a su vez entender diferentes conceptos que son necesarios para su uso. Incluye ejemplos de configuración, creación de cadenas de prompts, manejo de memoria y generación de contenido educativo.
  
 ## Estructura 
  
